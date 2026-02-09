@@ -1,0 +1,86 @@
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #a9c7ef;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Product Card */
+.product-card {
+    background-color: #806d6d;
+    width: 320px;
+    padding: 25px;
+    height: 320px;
+    border-radius: 12px;
+    text-align: center;
+   
+}
+
+/* Pseudo-element (Decorative Ribbon) */
+.product-card::before {
+
+    content: "Popular";
+     font-family:  Geneva, Verdana, sans-serif;
+    top: 15px;
+    right: -30px;
+    background-color: #d69595;
+    color: #fff;
+    padding: 5px 30px;
+    font-size: 12px;
+    font-weight: bolder;
+  
+}
+
+/* Title */
+.product-title {
+    font-size: 22px;
+    color: #640c0c;
+    margin-bottom: 15px;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Title underline using pseudo-element */
+.product-title::after {
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #580b10;
+    margin: 8px auto;
+}
+
+/* Description */
+.product-desc {
+    font-size: 14px;
+    background-color: #760606;
+    color: #e7e1e1;
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Price Styling */
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #62062b;
+    margin-bottom: 20px;
+}
+
+.price span {
+    font-size: 18px;
+    vertical-align: top;
+}
+
+.button span {
+    font-weight: bolder;
+    color: #f4dee6;
+    background-color: #760606;
+    font-size: 16px;
+}
